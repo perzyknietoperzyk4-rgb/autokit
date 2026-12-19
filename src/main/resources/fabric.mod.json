@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autokit",
+  "version": "${version}",
+  "name": "AutoKit",
+  "description": "Automatycznie wysyla komende (domyslnie /kit) co ustawiony czas. Klawisz K wlacza/wylacza.",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.autokit.AutoKitClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
